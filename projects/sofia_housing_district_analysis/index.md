@@ -198,7 +198,7 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 
 This project took me from a question I had as a renter to a full pipeline, and it taught me a lot.
 
-- **Web scraping.** I used BeautifulSoup to collect tens of thousands of listings from imoti.info, handling pagination, duplicate ads and inconsistent page layouts along the way.
+- **Web scraping.** I used BeautifulSoup to collect tens of thousands of listings from [imoti.info](https://imoti.info/en), handling pagination, duplicate ads and inconsistent page layouts along the way.
 - **Cleaning and mapping messy data.** Matching listing locations to the official neighborhood names meant transliterating Cyrillic, writing regular expressions for edge cases and deciding what to do with locations that don't exist in the official file.
 - **Working with geospatial data.** I learned to handle GeoJSON files, project them into a metric coordinate system and run spatial joins.
 - **Making architectural decisions.** I chose which work belonged in Python, SQL and Power BI, and how to pass the data between them.
