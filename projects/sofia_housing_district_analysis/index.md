@@ -54,8 +54,8 @@ Graph 1: *Infrastructure Index & Price Correlations*
 
 2. **The districts that offer the best price-to-infrastructure value are the ones below the trendline** on “Infrastructure Index vs Median 1-bedroom Apartment Rent” and “Infrastructure Index vs Median 1-bedroom Apartment Sale” graphs. With the districts higher on y-axis for a higher budget and lower for a lower budget. This isn’t to say that the districts above the trendline are unreasonably overpriced. The data used in the project isn’t exhaustive: more measuring points could improve the results (air quality index, crime index etc).
 
-![Best districts below the trendline](../../assets/photos/sofia_housing_district_analysis/graph_2.png)
-Graph 2: *Best districts below the trendline*
+![Best districts below are the trendline](../../assets/photos/sofia_housing_district_analysis/graph_2.png)
+Graph 2: *Best districts are below the trendline*
 
 3. **Renting or purchasing from a private seller does not directly offer a significantly better deal.** Renting from a private seller may be only marginally cheaper but this finding still does not bear out in the median price comparison. 1-bedroom apartments bought through an agency are only cheaper by **3.8%** by median price by **5.5%** by average price.
 
@@ -121,10 +121,10 @@ Graph 4: *Significant difference between population density*
 ![Top 10 agencies occupy a substantial posting share](../../assets/photos/sofia_housing_district_analysis/graph_5.png)
 Graph 5: *Top 10 agencies occupy a substantial posting share*
 
-![Total number of agencies](../../assets/photos/sofia_housing_district_analysis/graph_6.png)
+![Total number of agencies](../../assets/photos/sofia_housing_district_analysis/graph_6.png)<br>
 Graph 6: *Total number of agencies*
 
-![Median listing count by agencies is only 4](../../assets/photos/sofia_housing_district_analysis/graph_7.png)
+![Median listing count by agencies is only 4](../../assets/photos/sofia_housing_district_analysis/graph_7.png)<br>
 Graph 7: *Median listing count by agencies is only 4*
 
 3. **Median 1-bedroom apartment prices for sale have a significantly bigger range than prices for rent.** Prices fluctuated 78% and 40% respectively relative to the average prices. (Percentage range = (Range / Average Value) \* 100)
