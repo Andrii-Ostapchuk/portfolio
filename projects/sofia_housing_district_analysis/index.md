@@ -26,28 +26,22 @@ I struggled with identifying best districts to rent an apartment in Sofia. This 
 
 ## Data Used:
 
-This project uses data from the two primary sources: websites **imoti.info** – Real Estate Portal and **urbandata.sofia.bg** – Sofia Municipality Urban Data Platform.
+This project uses data from the two primary sources: websites [imoti.info](https://imoti.info/en) – Real Estate Portal and [urbandata.sofia.bg](https://urbandata.sofia.bg/) – Sofia Municipality Urban Data Platform.
 
 Two datasets have been scraped from imoti.info: **for-rent** and **for-sale** listings.
 
 Eight Sofia infrastructure datasets have been taken from urbandata.sofia.bg:
 
 1. [Neighborhoods of the Sofia Municipality](https://urbandata.sofia.bg/dataset/districts)
-2. **Districts of the Sofia Municipality**: https://urbandata.sofia.bg/dataset/districts-of-sofia-municipality
-3. **Kindergartens – points**:  
-   https://urbandata.sofia.bg/dataset/kindergarten-locations-point
-4. **Schools – points**:  
-   https://urbandata.sofia.bg/dataset/school-locations-points
-5. **Parking spaces**:  
-   https://urbandata.sofia.bg/tl/dataset/parking-space
-6. **Access to parks (400, 800, 1200, 2000 m)**:  
-   https://urbandata.sofia.bg/tl/dataset/access-to-parks-400-800-1200-2000-m
-7. **Access to Public Transport**:  
-   https://urbandata.sofia.bg/tl/dataset/accessibility-to-public-transport
-8. **Concentration of health infrastructure by urban planning units**:  
-   https://urbandata.sofia.bg/tl/dataset/concentration-of-healthcare-infrastructure-by-urban-planning-units
+2. [Districts of the Sofia Municipality](https://urbandata.sofia.bg/dataset/districts-of-sofia-municipality)
+3. [Kindergartens – points](https://urbandata.sofia.bg/dataset/kindergarten-locations-point)
+4. [Schools – points](https://urbandata.sofia.bg/dataset/school-locations-points)
+5. [Parking spaces](https://urbandata.sofia.bg/tl/dataset/parking-space)
+6. [Access to parks (400, 800, 1200, 2000 m)](https://urbandata.sofia.bg/tl/dataset/access-to-parks-400-800-1200-2000-m)
+7. [Access to Public Transport](https://urbandata.sofia.bg/tl/dataset/accessibility-to-public-transport)
+8. [Concentration of health infrastructure by urban planning units](https://urbandata.sofia.bg/tl/dataset/concentration-of-healthcare-infrastructure-by-urban-planning-units)
 
-And also, a **Sofia population table** has been found on https://www.sofia.bg/bg/web/guest/d/census2021-population-sof.
+And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2021-population-sof) from the pdf file linked.
 
 ---
 
@@ -62,10 +56,10 @@ And also, a **Sofia population table** has been found on https://www.sofia.bg/bg
 ## Main Tools Used:
 
 1. **Python libraries:**
-   - a. **BeautifulSoup**: scraping listing data from imoti.info.
-   - b. **Pandas and GeoPandas**: transforming and matching the datasets resulting from scraping and files from urbandata.sofia.bg.
-   - c. **cyrtranslit**: transliterating Bulgarian names in Cyrillic into Latin.
-   - d. **re (Regular Expressions)**: handling edge-cases in data cleaning and mapping
+   - **BeautifulSoup**: scraping listing data from imoti.info.
+   - **Pandas and GeoPandas**: transforming and matching the datasets resulting from scraping and files from urbandata.sofia.bg.
+   - **cyrtranslit**: transliterating Bulgarian names in Cyrillic into Latin.
+   - **re (Regular Expressions)**: handling edge-cases in data cleaning and mapping
 2. **SQL**: table joining and aggregation.
 3. **Power BI**: visuals.
 
@@ -100,8 +94,7 @@ And also, a **Sofia population table** has been found on https://www.sofia.bg/bg
 6. **Putting it altogether.** The cleaned tables went into SQL, where I joined and aggregated them into several single district-level reporting views.
 
 7. **Creating visuals.** SQL views feed the Power BI dashboard. Combining all infrastructure measures an Infrastructure Index was developed.
-
-   **Infrastructure Index** is the average of six equally weighted infrastructure categories, scaled from 0 to 100: schools, kindergartens, parking spaces, accessible public transport stops, healthcare facilities and park coverage. Each of the first five is measured twice, per 1,000 residents and per km2. Park coverage is the share of the district's area within 800 m of a park. Every measure is min-max normalized across Sofia's districts (lowest district = 0, highest = 1), so the score shows a district's standing *relative to the others*, not an absolute level of quality.
+   - **Infrastructure Index** is the average of six equally weighted infrastructure categories, scaled from 0 to 100: schools, kindergartens, parking spaces, accessible public transport stops, healthcare facilities and park coverage. Each of the first five is measured twice, per 1,000 residents and per km2. Park coverage is the share of the district's area within 800 m of a park. Every measure is min-max normalized across Sofia's districts (lowest district = 0, highest = 1), so the score shows a district's standing *relative to the others*, not an absolute level of quality.
 
 ---
 
@@ -112,19 +105,6 @@ And also, a **Sofia population table** has been found on https://www.sofia.bg/bg
 3. **Median 1-bedroom apartment prices for sale have a significantly bigger range than prices for rent.** Prices fluctuated 78% and 40% respectively relative to the average prices. (Percentage range = (Range / Average Value) \* 100)
 4. **The previous finding supports the discrepancy on average rent payback periods.** Nadezhda has the lowest rent payback period: 202 months, whereas Izgrev takes the top with 385 months; 62% percentage range relative to the average value.
 5. **Parking spaces available in the data are distributed unevenly** and are significantly more prevalent in central districts rather than in the periphery.
-
----
-
-## Caveats and Limitations:
-
-1. **No price data** on Bankya and Novi Iskar from the scraped files.
-2. **Postings on any particular websites should not be viewed as a definitive condition of a housing market** because of the following reasons:
-   - a. Many postings can be agencies advertising themselves and be lower priced with the hope to rent out more expensive objects stored only in their databases, effectively “baiting” the customers.
-   - b. Many apartments are posted on other websites or are not posted at all on imoti.info or are rented out through the word of mouth.
-3. **Data from urbandata.sofia.bg dates back to 2017-2021, population data – to 2021.** Which means the datasets do not include recent developments.
-4. **The infrastructure measures count facilities, not quality or capacity.**
-5. **Per-km² measures divide by total district area,** including forests and farmland, which penalizes large districts like Vitosha and Pancharevo.
-
 ---
 
 ## Outcomes:
@@ -140,6 +120,18 @@ And also, a **Sofia population table** has been found on https://www.sofia.bg/bg
 - **Low budget:** Kremikovtsi, Serdika
 - **Medium budget:** Ilinden, Krasno Selo (slightly above the trendline)
 - **High budget:** Oborishte, Vazrazhdane
+
+---
+
+## Caveats and Limitations:
+
+1. **No price data** on Bankya and Novi Iskar from the scraped files.
+2. **Postings on any particular websites should not be viewed as a definitive condition of a housing market** because of the following reasons:
+   - Many postings can be agencies advertising themselves and be lower priced with the hope to rent out more expensive objects stored only in their databases, effectively “baiting” the customers.
+   - Many apartments are posted on other websites or are not posted at all on imoti.info or are rented out through the word of mouth.
+3. **Data from urbandata.sofia.bg dates back to 2017-2021, population data – to 2021.** Which means the datasets do not include recent developments.
+4. **The infrastructure measures count facilities, not quality or capacity.**
+5. **Per-km² measures divide by total district area,** including forests and farmland, which penalizes large districts like Vitosha and Pancharevo.
 
 ---
 
@@ -161,8 +153,7 @@ And also, a **Sofia population table** has been found on https://www.sofia.bg/bg
 5. **Make it usable for decision-making**
    - Add a Power BI what-if control where the user sets their budget and the importance of each infrastructure category, and the dashboard ranks districts accordingly. This would turn the findings into a personal recommendation tool.
 6. **Cloud hosting**
-
-   Host the SQL database on a cloud storage provider, such as Azure, for smoother share and use across multiple devices.
+   - Host the SQL database on a cloud storage provider, such as Azure, for smoother share and use across multiple devices.
 
 ---
 
@@ -182,5 +173,9 @@ This project took me from a question I had as a renter to a full pipeline, and i
 
 ## Links:
 
-- **GitHub project repository** with full source code and visuals (https://github.com/Andrii-Ostapchuk/sofia_housing_districts_analysis)
-- **My LinkedIn page** (https://www.linkedin.com/in/andrii-ostapchuk-in/)
+- [GitHub project repository](https://github.com/Andrii-Ostapchuk/sofia_housing_districts_analysis) with full source code and visuals.
+- [My LinkedIn page](https://www.linkedin.com/in/andrii-ostapchuk-in/)
+
+---
+
+## Thank you for appreciating my project!
