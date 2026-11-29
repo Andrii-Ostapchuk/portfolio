@@ -121,12 +121,10 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
    ![Top 10 agencies occupy a substantial posting share](../../assets/photos/sofia_housing_district_analysis/graph_5.png)
    Graph 5: *Top 10 agencies occupy a substantial posting share*
 
-   ![Total number of agencies](../../assets/photos/sofia_housing_district_analysis/graph_6.png)
-
+   ![Total number of agencies](../../assets/photos/sofia_housing_district_analysis/graph_6.png)  
    Graph 6: *Total number of agencies*
 
-   ![Median listing count by agencies is only 4](../../assets/photos/sofia_housing_district_analysis/graph_7.png)
-
+   ![Median listing count by agencies is only 4](../../assets/photos/sofia_housing_district_analysis/graph_7.png)  
    Graph 7: *Median listing count by agencies is only 4*
 
 3. **Median 1-bedroom apartment prices for sale have a significantly bigger range than prices for rent.** Prices fluctuated 78% and 40% respectively relative to the average prices. (Percentage range = (Range / Average Value) \* 100)
