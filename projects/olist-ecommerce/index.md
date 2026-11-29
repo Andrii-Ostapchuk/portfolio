@@ -97,7 +97,7 @@ The business has a stable foundation to scale marketing and retention on - growt
 
 Across the full dataset period, new customer sign-ups climbed consistently without dramatic spikes or crashes which signifies sustainable growth rather than short-lived marketing bursts.
 
-![Customer Acquisition Over Time](../../assets/photos/insight_1.png)
+![Customer Acquisition Over Time](../../assets/photos/olist-ecommerce/insight_1.png)
 Graph 1: *Customer Acquisition Over Time*
 
 <div style="margin-bottom: 50px;"></div>
@@ -109,7 +109,7 @@ These windows are the best times to plan inventory, seller capacity and marketin
 
 Twice a year, revenue growth for the leading categories accelerates: once mid-year (**May–Jul**) and once around the holidays (**Nov–Jan**) - a repeatable seasonal pattern worth building the calendar around.
 
-![Top Categories MoM Revenue Growth](../../assets/photos/insight_2.png)
+![Top Categories MoM Revenue Growth](../../assets/photos/olist-ecommerce/insight_2.png)
 Graph 2: *Top Categories MoM Revenue Growth*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
@@ -123,7 +123,7 @@ A handful of bulky/heavy categories are scoring higher freight-to-price ratios e
 
 Every summer, shipping costs climb relative to item price, and it's disproportionately driven by `bed_bath_table`, `health_beauty`, and `furniture_decor` - categories that are either heavy, bulky, or both.
 
-![Freight to Price Ratio Trend](../../assets/photos/insight_3.png)
+![Freight to Price Ratio Trend](../../assets/photos/olist-ecommerce/insight_3.png)
 Graph 3: *Freight to Price Ratio Trend*
 
 <div style="margin-bottom: 50px;"></div>
@@ -135,7 +135,7 @@ On-time delivery is likely the single highest-leverage fix for review scores. Bi
 
 When an order arrives later than promised, satisfaction doesn't just dip - it drops sharply. Delivery reliability outweighs almost every other factor tested against review scores.
 
-![Review Score vs Delivery Delay](../../assets/photos/insight_4.png)
+![Review Score vs Delivery Delay](../../assets/photos/olist-ecommerce/insight_4.png)
 Graph 4: *Review Score vs Delivery Delay*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
@@ -149,7 +149,7 @@ The pattern in state RR (Roraima) is interesting but too small to act on - flagg
 
 Credit card is the dominant payment method across almost every state. RR stands out with the highest boleto and zero debit-card or voucher usage - but with so few orders, this is a curiosity, not a trend.
 
-![Payment Type Distribution by State](../../assets/photos/insight_5.png)
+![Payment Type Distribution by State](../../assets/photos/olist-ecommerce/insight_5.png)
 Graph 5: *Payment Type Distribution by State*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
@@ -169,7 +169,7 @@ Satisfaction Rating: Excellent (>=4.0), Needs Improvement (3.0-3.99), Bad (<3.0)
 
 As sellers handle more orders, the share of merely "needs improvement" reviews rises - but, surprisingly, the share of outright "bad" reviews falls. **Open question: why?** (See [Caveats](#caveats).)
 
-![Seller Volume vs Review Score Matrix](../../assets/photos/insight_6.png)
+![Seller Volume vs Review Score Matrix](../../assets/photos/olist-ecommerce/insight_6.png)
 Graph 6: *Seller Volume vs Review Score Matrix*
 
 <div style="margin-bottom: 50px;"></div>
@@ -190,7 +190,7 @@ Insufficient Data: First recorded active month, where no previous-month comparis
 
 Leader seller-months give the platform a solid revenue base. Cooling Off seller-months already perform nearly as well but are not such numerous - a natural pipeline into the Leader tier. Recovering and Underperforming sellers make up half the base by count but contribute far less revenue each - the single biggest opportunity to lift overall platform sales.
 
-![Seller Performance Health Tiers](../../assets/photos/insight_7.png)
+![Seller Performance Health Tiers](../../assets/photos/olist-ecommerce/insight_7.png)
 Graph 7: *Seller Performance Health Tiers*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
@@ -217,7 +217,7 @@ General / Low Value: ELSE - Remaining customers with moderate/low recency and re
 
 New customers form the largest group - but the next three largest are **Cannot Lose Them**, **Lost**, and **At Risk**, not repeat loyal buyers. The base is fragile, and losing these segments would hurt more than the new-customer pipeline can offset.
 
-![Customer RFM Cohort Segmentation](../../assets/photos/insight_8.png)
+![Customer RFM Cohort Segmentation](../../assets/photos/olist-ecommerce/insight_8.png)
 Graph 8: *Customer RFM Cohort Segmentation*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
@@ -231,7 +231,7 @@ Olist's core value proposition is connecting customers with sellers *outside* th
 
 Most purchases aren't local - customers are routinely buying from sellers in a different state, making cross-state logistics a core (not peripheral) part of the business model.
 
-![Cross-State vs In-State Revenue Share](../../assets/photos/insight_9.png)
+![Cross-State vs In-State Revenue Share](../../assets/photos/olist-ecommerce/insight_9.png)
 Graph 9: *Cross-State vs In-State Revenue Share*
 
 <div style="margin-bottom: 50px;"></div>
@@ -243,7 +243,7 @@ This is a small but extremely valuable customer profile worth understanding and 
 
 The single biggest source of net revenue is orders that arrive **6+ days early**, ship **cross-state**, are placed by **Cannot Lose Them** customers, and are paid in **7+ installments** - a specific, high-value combination worth targeting directly, additionally indicating at the importance of preserving **Cannot Lose Them** customers.
 
-![High-Value Order Profile Analysis](../../assets/photos/insight_10.png)
+![High-Value Order Profile Analysis](../../assets/photos/olist-ecommerce/insight_10.png)
 Graph 10: *High-Value Order Profile Analysis*
 
 <hr style="border: none; height: 2px; background-color: #d0d7de; margin: 70px 0;">
