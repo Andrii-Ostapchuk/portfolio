@@ -47,17 +47,17 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 
 ## Key findings:
 
-1. **Infrastructure predicts sale prices more strongly than rents (r = 0.68 vs. r = 0.42).** However, some districts deviate from the trend. **Oborishte**, the top district on my infrastructure index, is cheaper than the trend predicts for both rent and sale price. **Triaditsa** charges a premium on both, and **Pancharevo** on rent only, while **Izgrev** and **Lozenets** for-sale prices are far above what infrastructure alone would suggest.
+   1. **Infrastructure predicts sale prices more strongly than rents (r = 0.68 vs. r = 0.42).** However, some districts deviate from the trend. **Oborishte**, the top district on my infrastructure index, is cheaper than the trend predicts for both rent and sale price. **Triaditsa** charges a premium on both, and **Pancharevo** on rent only, while **Izgrev** and **Lozenets** for-sale prices are far above what infrastructure alone would suggest.
 
 ![Infrastructure Index & Price Correlations](../../assets/photos/sofia_housing_district_analysis/graph_1.png)
 Graph 1: *Infrastructure Index & Price Correlations*
 
-2. **The districts that offer the best price-to-infrastructure value are the ones below the trendline** on “Infrastructure Index vs Median 1-bedroom Apartment Rent” and “Infrastructure Index vs Median 1-bedroom Apartment Sale” graphs. With the districts higher on y-axis for a higher budget and lower for a lower budget. This isn’t to say that the districts above the trendline are unreasonably overpriced. The data used in the project isn’t exhaustive: more measuring points could improve the results (air quality index, crime index etc).
+   2. **The districts that offer the best price-to-infrastructure value are the ones below the trendline** on “Infrastructure Index vs Median 1-bedroom Apartment Rent” and “Infrastructure Index vs Median 1-bedroom Apartment Sale” graphs. With the districts higher on y-axis for a higher budget and lower for a lower budget. This isn’t to say that the districts above the trendline are unreasonably overpriced. The data used in the project isn’t exhaustive: more measuring points could improve the results (air quality index, crime index etc).
 
 ![Best districts below are the trendline](../../assets/photos/sofia_housing_district_analysis/graph_2.png)
 Graph 2: *Best districts are below the trendline*
 
-3. **Renting or purchasing from a private seller does not directly offer a significantly better deal.** Renting from a private seller may be only marginally cheaper but this finding still does not bear out in the median price comparison. 1-bedroom apartments bought through an agency are only cheaper by **3.8%** by median price by **5.5%** by average price.
+   3. **Renting or purchasing from a private seller does not directly offer a significantly better deal.** Renting from a private seller may be only marginally cheaper but this finding still does not bear out in the median price comparison. 1-bedroom apartments bought through an agency are only cheaper by **3.8%** by median price by **5.5%** by average price.
 
 ![Prices from private sellers do not vary significantly from agencies' prices](../../assets/photos/sofia_housing_district_analysis/graph_3.png)
 Graph 3: *Prices from private sellers do not vary significantly from agencies' prices*
