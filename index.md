@@ -7,5 +7,5 @@ Welcome to my technical portfolio. Below are my documented case studies.
 * [**Olist E-Commerce Data Warehouse & BI Pipeline**](./projects/olist-ecommerce/)
 
 
-* [**Next Project Title Here**](./projects/sofia_housing_district_analysis/)
+* [**Comparing Housing Prices and Infrastructure Across Sofia's Districts**](./projects/sofia_housing_district_analysis/)
 
