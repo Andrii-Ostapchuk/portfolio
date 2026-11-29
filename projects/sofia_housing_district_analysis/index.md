@@ -146,13 +146,13 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 
 ## Outcomes:
 
-**Districts that offer the best value for price deals for rent:**
+**Districts that offer the best infrastructure value for price deals for rent:**
 
 - **Low budget:** Ilinden, Kremikovtsi
 - **Medium budget:** Krasno Selo, Vazrazhdane
 - **High budget:** Oborishte, Sredets (slightly above the trendline)
 
-**Districts that offer the best value for price deals for sale:**
+**Districts that offer the best infrastructure value for price deals for sale:**
 
 - **Low budget:** Kremikovtsi, Serdika
 - **Medium budget:** Ilinden, Krasno Selo (slightly above the trendline)
