@@ -105,6 +105,7 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 3. **Median 1-bedroom apartment prices for sale have a significantly bigger range than prices for rent.** Prices fluctuated 78% and 40% respectively relative to the average prices. (Percentage range = (Range / Average Value) \* 100)
 4. **The previous finding supports the discrepancy on average rent payback periods.** Nadezhda has the lowest rent payback period: 202 months, whereas Izgrev takes the top with 385 months; 62% percentage range relative to the average value.
 5. **Parking spaces available in the data are distributed unevenly** and are significantly more prevalent in central districts rather than in the periphery.
+   
 ---
 
 ## Outcomes:
@@ -178,4 +179,4 @@ This project took me from a question I had as a renter to a full pipeline, and i
 
 ---
 
-## Thank you for appreciating my project!
+## Thank you for appreciating my project!😉
