@@ -48,8 +48,16 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 ## Key findings:
 
 1. **Infrastructure predicts sale prices more strongly than rents (r = 0.68 vs. r = 0.42).** However, some districts deviate from the trend. **Oborishte**, the top district on my infrastructure index, is cheaper than the trend predicts for both rent and sale price. **Triaditsa** charges a premium on both, and **Pancharevo** on rent only, while **Izgrev** and **Lozenets** for-sale prices are far above what infrastructure alone would suggest.
+
+Graph 1: *Infrastructure Index & Price Correlations*
+
 2. **The districts that offer the best price-to-infrastructure value are the ones below the trendline** on “Infrastructure Index vs Median 1-bedroom Apartment Rent” and “Infrastructure Index vs Median 1-bedroom Apartment Sale” graphs. With the districts higher on y-axis for a higher budget and lower for a lower budget. This isn’t to say that the districts above the trendline are unreasonably overpriced. The data used in the project isn’t exhaustive: more measuring points could improve the results (air quality index, crime index etc).
+
+Graph 2: *Best districts below the trendline*
+
 3. **Renting or purchasing from a private seller does not directly offer a significantly better deal.** Renting from a private seller may be only marginally cheaper but this finding still does not bear out in the median price comparison. 1-bedroom apartments bought through an agency are only cheaper by **3.8%** by median price by **5.5%** by average price.
+
+Graph 3: *Prices from private sellers do not vary significantly from agencies' prices*
 
 ---
 
@@ -101,11 +109,29 @@ And also, a [Sofia population table](https://www.sofia.bg/bg/web/guest/d/census2
 ## Other Takeaways
 
 1. **Population density is very uneven across districts.** This is due to the fact that some districts include non-living nature areas (for example, Pancharevo and Vitosha).
+
+Graph 4: *Significant difference between population density*
+
 2. **Top 10 real estate agencies constitute 31.21% of all for-rent listings and 26.35% of all for-sale listings.** With the total number of agencies sharing listings 1309 and 1836 respectively and a median number listing for an agency of only 4.
+
+Graph 5: *Top 10 agencies occupy a substantial posting share*
+
+Graph 6: *Total number of agencies*
+
+Graph 7: *Median listing count by agencies is only 4*
+
 3. **Median 1-bedroom apartment prices for sale have a significantly bigger range than prices for rent.** Prices fluctuated 78% and 40% respectively relative to the average prices. (Percentage range = (Range / Average Value) \* 100)
-4. **The previous finding supports the discrepancy on average rent payback periods.** Nadezhda has the lowest rent payback period: 202 months, whereas Izgrev takes the top with 385 months; 62% percentage range relative to the average value.
-5. **Parking spaces available in the data are distributed unevenly** and are significantly more prevalent in central districts rather than in the periphery.
-   
+
+Graph 8: *Much larger range in sale prices than rent*
+
+5. **The previous finding supports the discrepancy on average rent payback periods.** Nadezhda has the lowest rent payback period: 202 months, whereas Izgrev takes the top with 385 months; 62% percentage range relative to the average value.
+
+Graph 9: *Payback period in months*
+
+6. **Parking spaces available in the data are distributed unevenly** and are significantly more prevalent in central districts rather than in the periphery.
+
+Graph 10: *Much more parking spaces in central districts*
+
 ---
 
 ## Outcomes:
