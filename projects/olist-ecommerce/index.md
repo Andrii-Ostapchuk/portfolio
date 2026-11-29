@@ -280,3 +280,7 @@ Graph 10: *High-Value Order Profile Analysis*
 - **RFM scoring:** Recency and Monetary scores are quintile-based (1–5), calculated **relative to this dataset's own population** - they are not universal benchmarks and would shift if applied to a different customer base or time window.
 - **Open question:** Why high-volume sellers see more "needs improvement" but fewer "bad" reviews ([*Insight 6*](#insight-6)) is unresolved in this analysis - it would benefit from qualitative follow-up, e.g. review-text sentiment analysis.
 - **Delivery delay definition:** "Delayed" is calculated as actual delivery date minus estimated delivery date.
+  
+---
+
+## Thank you for appreciating my project!😉
