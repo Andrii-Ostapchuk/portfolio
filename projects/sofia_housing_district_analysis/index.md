@@ -32,7 +32,7 @@ Two datasets have been scraped from imoti.info: **for-rent** and **for-sale** li
 
 Eight Sofia infrastructure datasets have been taken from urbandata.sofia.bg:
 
-1. [**Neighborhoods of the Sofia Municipality**](https://urbandata.sofia.bg/dataset/districts)
+1. [Neighborhoods of the Sofia Municipality](https://urbandata.sofia.bg/dataset/districts)
 2. **Districts of the Sofia Municipality**: https://urbandata.sofia.bg/dataset/districts-of-sofia-municipality
 3. **Kindergartens – points**:  
    https://urbandata.sofia.bg/dataset/kindergarten-locations-point
