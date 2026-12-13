@@ -15,7 +15,7 @@ I struggled with identifying best districts to rent an apartment in Sofia. This 
 
 ---
 
-## Questions Set Out to Answer:
+## Project Questions:
 
 - Which Sofia districts offer the most infrastructure for rent and sale?
 - Which Sofia districts offer the best real estate investments?
