@@ -1,11 +1,14 @@
 # Data Analytics Portfolio
 
-Welcome to my technical portfolio. Below are my documented case studies.
+Welcome to my technical portfolio. I hope you take great pleasure viewing my projects!
 
 ## Projects
 
-* [**Olist E-Commerce Data Warehouse & BI Pipeline**](./projects/olist-ecommerce/)
+* [**Comparing Housing Prices and Infrastructure Across Sofia's Districts (2026)**](./projects/sofia_housing_district_analysis/)
 
 
-* [**Comparing Housing Prices and Infrastructure Across Sofia's Districts**](./projects/sofia_housing_district_analysis/)
+* [**Olist E-Commerce Data Warehouse & BI Pipeline (2026)**](./projects/olist-ecommerce/)
+
+
+
 
